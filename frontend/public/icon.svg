@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lsBgGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D56FC" />
+      <stop offset="52%" stop-color="#1D7AFC" />
+      <stop offset="100%" stop-color="#12B5F5" />
+    </linearGradient>
+
+    <filter id="lsSoftShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0B2E7A" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect width="512" height="512" rx="124" fill="url(#lsBgGrad)" />
+
+  <!-- Subtle Rim Highlight -->
+  <rect
+    x="2"
+    y="2"
+    width="508"
+    height="508"
+    rx="122"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-opacity="0.16"
+    stroke-width="4"
+  />
+
+  <!-- LivSync House + Interlocking Sync Heart Emblem -->
+  <g
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="30"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#lsSoftShadow)"
+  >
+    <!-- Outer House Frame with Open Doorway Base -->
+    <path d="M 212 368 L 166 368 Q 134 368 134 336 L 134 234 Q 134 212 152 198 L 238 134 Q 256 121 274 134 L 360 198 Q 378 212 378 234 L 378 336 Q 378 368 346 368 L 300 368" />
+
+    <!-- Left Sync Loop crossing into Right Doorway Pillar -->
+    <path d="M 212 368 C 212 316, 174 294, 174 252 C 174 214, 214 198, 240 224 L 274 260 C 292 279, 300 308, 300 368" />
+
+    <!-- Right Sync Loop crossing into Left Doorway Pillar -->
+    <path d="M 300 368 C 300 316, 338 294, 338 252 C 338 214, 298 198, 272 224 L 238 260 C 220 279, 212 308, 212 368" />
+  </g>
+</svg>
